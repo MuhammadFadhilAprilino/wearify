@@ -1,0 +1,2 @@
+-- Seed data is currently inserted by server/models/seed.model.js during npm run db:setup.
+-- Keep this file for SQL-only seed additions when needed.
